@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef3f8;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.app {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+#mapContainer {
+  width: 560px;
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+svg {
+  width: 100%;
+  height: auto;
+}
+
+.country {
+  fill: #cfd8dc;
+  stroke: #333;
+  stroke-width: 1;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.country:hover {
+  fill: #4caf50;
+}
+
+.country.active {
+  fill: #ffb300;
+}
+
+.panel {
+  width: 320px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 10px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+#feedback {
+  margin-top: 12px;
+  font-weight: bold;
+  min-height: 24px;
+}
